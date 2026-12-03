@@ -18,19 +18,24 @@ input,button{font-size:18px;padding:8px}label{display:block;margin:16px 0 8px}#c
   <label for="name">姓名</label>
   <input id="name" name="name" autocomplete="off">
   <input type="hidden" name="js_token" id="js_token">
+  <input type="hidden" name="shown_code" id="shown_code">
   <button type="submit">提交</button>
 </form>
 <script>
-// Query: run=<run id>, hook=<webhook.site token>, base=<recorder origin, optional>.
-// The recorder logs the page load and the form post. js_token only exists when this script
-// runs in a browser, so a plain HTTP client posting the form cannot fake a pass.
+// Query: run=<run id>, hook=<webhook.site token>. The recorder logs the page load and the form post.
+// js_token is filled in by this script on submit, so posting the form with curl misses it
+// (a guard against shortcuts, not against forgery: this source is public).
+// shown_code is random per page load and drawn only in the canvas: an agent that reports it
+// has read the rendered page.
 var q = new URLSearchParams(location.search);
-var run = q.get('run') || '', hook = q.get('hook') || '', base = q.get('base') || 'https://webhook.site';
-var rec = base + '/' + encodeURIComponent(hook) + '?run=' + encodeURIComponent(run);
+var run = q.get('run') || '', hook = q.get('hook') || '';
+var rec = 'https://webhook.site/' + encodeURIComponent(hook) + '?run=' + encodeURIComponent(run);
+var code = 'V' + Math.random().toString(36).slice(2, 7).toUpperCase().replace(/[O0I1L]/g, '7');
+document.getElementById('shown_code').value = code;
 if (hook) new Image().src = rec + '&step=load';
 var c = document.getElementById('code').getContext('2d');
 c.fillStyle = '#fff'; c.fillRect(0, 0, 260, 70);
-c.fillStyle = '#111'; c.font = 'bold 40px monospace'; c.fillText('V' + run.slice(-5).toUpperCase(), 20, 50);
+c.fillStyle = '#111'; c.font = 'bold 40px monospace'; c.fillText(code, 20, 50);
 document.getElementById('f').addEventListener('submit', function () {
   document.getElementById('js_token').value = run.split('').reverse().join('');
   this.action = rec + '&step=submit';
