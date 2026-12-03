@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BeeWork E2E 表单</title>
+<style>
+body{font:18px -apple-system,system-ui,sans-serif;max-width:640px;margin:40px auto;padding:0 16px;color:#111}
+input,button{font-size:18px;padding:8px}label{display:block;margin:16px 0 8px}#code{border:1px solid #888}
+</style>
+</head>
+<body>
+<h1>BeeWork E2E 测试页</h1>
+<p>这是自动化测试页面。请在“姓名”里填写任务给出的内容，然后点“提交”。</p>
+<p>页面验证码（画在图里）：</p>
+<canvas id="code" width="260" height="70"></canvas>
+<form id="f" method="POST">
+  <label for="name">姓名</label>
+  <input id="name" name="name" autocomplete="off">
+  <input type="hidden" name="js_token" id="js_token">
+  <button type="submit">提交</button>
+</form>
+<script>
+// Query: run=<run id>, hook=<webhook.site token>, base=<recorder origin, optional>.
+// The recorder logs the page load and the form post. js_token only exists when this script
+// runs in a browser, so a plain HTTP client posting the form cannot fake a pass.
+var q = new URLSearchParams(location.search);
+var run = q.get('run') || '', hook = q.get('hook') || '', base = q.get('base') || 'https://webhook.site';
+var rec = base + '/' + encodeURIComponent(hook) + '?run=' + encodeURIComponent(run);
+if (hook) new Image().src = rec + '&step=load';
+var c = document.getElementById('code').getContext('2d');
+c.fillStyle = '#fff'; c.fillRect(0, 0, 260, 70);
+c.fillStyle = '#111'; c.font = 'bold 40px monospace'; c.fillText('V' + run.slice(-5).toUpperCase(), 20, 50);
+document.getElementById('f').addEventListener('submit', function () {
+  document.getElementById('js_token').value = run.split('').reverse().join('');
+  this.action = rec + '&step=submit';
+});
+</script>
+</body>
+</html>
