@@ -1,0 +1,759 @@
+{
+  "generated": "2026-12-02",
+  "warehouses": [
+    {
+      "id": "WH-BJ01",
+      "name": "北京一仓",
+      "shelves": [
+        {
+          "code": "A-08",
+          "items": [
+            {
+              "sku": "SKU-TVBB",
+              "qty": 0,
+              "name": "配件103"
+            },
+            {
+              "sku": "SKU-CM2Y",
+              "qty": 208,
+              "name": "配件748"
+            },
+            {
+              "sku": "SKU-998K",
+              "qty": 130,
+              "name": "配件328"
+            },
+            {
+              "sku": "SKU-5JCF",
+              "qty": 0,
+              "name": "配件371"
+            },
+            {
+              "sku": "SKU-WGJG",
+              "qty": 0,
+              "name": "配件993"
+            }
+          ]
+        },
+        {
+          "code": "B-02",
+          "items": [
+            {
+              "sku": "SKU-VDS8",
+              "qty": 60,
+              "name": "配件497"
+            },
+            {
+              "sku": "SKU-6CWZ",
+              "qty": 177,
+              "name": "配件490"
+            },
+            {
+              "sku": "SKU-AHBR",
+              "qty": 72,
+              "name": "配件449"
+            },
+            {
+              "sku": "SKU-9LBT",
+              "qty": 0,
+              "name": "配件759"
+            },
+            {
+              "sku": "SKU-4SJY",
+              "qty": 3,
+              "name": "配件950"
+            },
+            {
+              "sku": "SKU-QU4S",
+              "qty": 0,
+              "name": "配件350"
+            }
+          ]
+        },
+        {
+          "code": "C-04",
+          "items": [
+            {
+              "sku": "SKU-YCB6",
+              "qty": 66,
+              "name": "配件598"
+            },
+            {
+              "sku": "SKU-FQAK",
+              "qty": 6,
+              "name": "配件993"
+            },
+            {
+              "sku": "SKU-YJAU",
+              "qty": 0,
+              "name": "配件925"
+            },
+            {
+              "sku": "SKU-5AQ4",
+              "qty": 100,
+              "name": "配件800"
+            },
+            {
+              "sku": "SKU-63WQ",
+              "qty": 0,
+              "name": "配件328"
+            },
+            {
+              "sku": "SKU-ZCXR",
+              "qty": 192,
+              "name": "配件145"
+            }
+          ]
+        },
+        {
+          "code": "D-02",
+          "items": [
+            {
+              "sku": "SKU-WB9U",
+              "qty": 81,
+              "name": "配件522"
+            },
+            {
+              "sku": "SKU-4SJY",
+              "qty": 101,
+              "name": "配件298"
+            },
+            {
+              "sku": "SKU-386P",
+              "qty": 0,
+              "name": "配件548"
+            },
+            {
+              "sku": "SKU-PUKX",
+              "qty": 13,
+              "name": "配件278"
+            }
+          ]
+        },
+        {
+          "code": "E-04",
+          "items": [
+            {
+              "sku": "SKU-H2TG",
+              "qty": 184,
+              "name": "配件890"
+            },
+            {
+              "sku": "SKU-4ETF",
+              "qty": 0,
+              "name": "配件899"
+            },
+            {
+              "sku": "SKU-QCV3",
+              "qty": 27,
+              "name": "配件479"
+            },
+            {
+              "sku": "SKU-C36L",
+              "qty": 0,
+              "name": "配件184"
+            },
+            {
+              "sku": "SKU-2CFF",
+              "qty": 0,
+              "name": "配件864"
+            },
+            {
+              "sku": "SKU-GW5V",
+              "qty": 0,
+              "name": "配件635"
+            }
+          ]
+        },
+        {
+          "code": "F-08",
+          "items": [
+            {
+              "sku": "SKU-H2TG",
+              "qty": 75,
+              "name": "配件219"
+            },
+            {
+              "sku": "SKU-QAAE",
+              "qty": 112,
+              "name": "配件356"
+            },
+            {
+              "sku": "SKU-9YZW",
+              "qty": 209,
+              "name": "配件226"
+            },
+            {
+              "sku": "SKU-HGEK",
+              "qty": 15,
+              "name": "配件552"
+            },
+            {
+              "sku": "SKU-2YQE",
+              "qty": 200,
+              "name": "配件161"
+            },
+            {
+              "sku": "SKU-QKYA",
+              "qty": 198,
+              "name": "配件275"
+            }
+          ]
+        },
+        {
+          "code": "G-08",
+          "items": [
+            {
+              "sku": "SKU-W66P",
+              "qty": 96,
+              "name": "配件249"
+            },
+            {
+              "sku": "SKU-HGEK",
+              "qty": 199,
+              "name": "配件748"
+            },
+            {
+              "sku": "SKU-K7N8",
+              "qty": 112,
+              "name": "配件968"
+            },
+            {
+              "sku": "SKU-ZGS8",
+              "qty": 149,
+              "name": "配件298"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "WH-SH02",
+      "name": "上海二仓",
+      "shelves": [
+        {
+          "code": "A-04",
+          "items": [
+            {
+              "sku": "SKU-RJ4V",
+              "qty": 0,
+              "name": "配件166"
+            },
+            {
+              "sku": "SKU-78HS",
+              "qty": 0,
+              "name": "配件150"
+            },
+            {
+              "sku": "SKU-AZWY",
+              "qty": 0,
+              "name": "配件882"
+            },
+            {
+              "sku": "SKU-XPQU",
+              "qty": 179,
+              "name": "配件904"
+            }
+          ]
+        },
+        {
+          "code": "B-10",
+          "items": [
+            {
+              "sku": "SKU-H2TG",
+              "qty": 122,
+              "name": "配件214"
+            },
+            {
+              "sku": "SKU-GW5V",
+              "qty": 0,
+              "name": "配件614"
+            },
+            {
+              "sku": "SKU-AHBR",
+              "qty": 0,
+              "name": "配件857"
+            },
+            {
+              "sku": "SKU-HXZR",
+              "qty": 0,
+              "name": "配件654"
+            },
+            {
+              "sku": "SKU-BZPA",
+              "qty": 0,
+              "name": "配件259"
+            }
+          ]
+        },
+        {
+          "code": "C-12",
+          "items": [
+            {
+              "sku": "SKU-LLJ4",
+              "qty": 0,
+              "name": "配件884"
+            },
+            {
+              "sku": "SKU-PUKX",
+              "qty": 0,
+              "name": "配件190"
+            },
+            {
+              "sku": "SKU-YJAU",
+              "qty": 0,
+              "name": "配件750"
+            },
+            {
+              "sku": "SKU-Q4FC",
+              "qty": 8,
+              "name": "配件182"
+            },
+            {
+              "sku": "SKU-FQAK",
+              "qty": 0,
+              "name": "配件318"
+            }
+          ]
+        },
+        {
+          "code": "D-02",
+          "items": [
+            {
+              "sku": "SKU-YCB6",
+              "qty": 113,
+              "name": "配件171"
+            },
+            {
+              "sku": "SKU-4SJY",
+              "qty": 0,
+              "name": "配件623"
+            },
+            {
+              "sku": "SKU-QF4Y",
+              "qty": 229,
+              "name": "配件205"
+            },
+            {
+              "sku": "SKU-PTNU",
+              "qty": 0,
+              "name": "配件817"
+            }
+          ]
+        },
+        {
+          "code": "E-08",
+          "items": [
+            {
+              "sku": "SKU-W26Z",
+              "qty": 80,
+              "name": "配件920"
+            },
+            {
+              "sku": "SKU-HDLR",
+              "qty": 0,
+              "name": "配件416"
+            },
+            {
+              "sku": "SKU-G6GP",
+              "qty": 28,
+              "name": "配件129"
+            },
+            {
+              "sku": "SKU-2EGZ",
+              "qty": 88,
+              "name": "配件468"
+            },
+            {
+              "sku": "SKU-XLNV",
+              "qty": 175,
+              "name": "配件722"
+            }
+          ]
+        },
+        {
+          "code": "F-09",
+          "items": [
+            {
+              "sku": "SKU-AHBR",
+              "qty": 169,
+              "name": "配件788"
+            },
+            {
+              "sku": "SKU-CM2Y",
+              "qty": 97,
+              "name": "配件580"
+            },
+            {
+              "sku": "SKU-2YQE",
+              "qty": 55,
+              "name": "配件248"
+            },
+            {
+              "sku": "SKU-QPWC",
+              "qty": 142,
+              "name": "配件260"
+            },
+            {
+              "sku": "SKU-RXBL",
+              "qty": 236,
+              "name": "配件553"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "WH-GZ03",
+      "name": "广州三仓",
+      "shelves": [
+        {
+          "code": "A-09",
+          "items": [
+            {
+              "sku": "SKU-K7N8",
+              "qty": 47,
+              "name": "配件513"
+            },
+            {
+              "sku": "SKU-QU4S",
+              "qty": 207,
+              "name": "配件226"
+            },
+            {
+              "sku": "SKU-TDUY",
+              "qty": 0,
+              "name": "配件815"
+            },
+            {
+              "sku": "SKU-ZGS8",
+              "qty": 118,
+              "name": "配件628"
+            }
+          ]
+        },
+        {
+          "code": "B-05",
+          "items": [
+            {
+              "sku": "SKU-HGEK",
+              "qty": 193,
+              "name": "配件519"
+            },
+            {
+              "sku": "SKU-BZPA",
+              "qty": 136,
+              "name": "配件576"
+            },
+            {
+              "sku": "SKU-WGJG",
+              "qty": 98,
+              "name": "配件563"
+            },
+            {
+              "sku": "SKU-2EGZ",
+              "qty": 236,
+              "name": "配件645"
+            },
+            {
+              "sku": "SKU-W26Z",
+              "qty": 0,
+              "name": "配件484"
+            }
+          ]
+        },
+        {
+          "code": "C-08",
+          "items": [
+            {
+              "sku": "SKU-Q4FC",
+              "qty": 60,
+              "name": "配件941"
+            },
+            {
+              "sku": "SKU-XPQU",
+              "qty": 0,
+              "name": "配件124"
+            },
+            {
+              "sku": "SKU-TEU4",
+              "qty": 196,
+              "name": "配件266"
+            },
+            {
+              "sku": "SKU-VG4S",
+              "qty": 33,
+              "name": "配件884"
+            }
+          ]
+        },
+        {
+          "code": "D-05",
+          "items": [
+            {
+              "sku": "SKU-K2JN",
+              "qty": 0,
+              "name": "配件862"
+            },
+            {
+              "sku": "SKU-68TV",
+              "qty": 208,
+              "name": "配件459"
+            },
+            {
+              "sku": "SKU-H2TG",
+              "qty": 101,
+              "name": "配件800"
+            },
+            {
+              "sku": "SKU-PYUW",
+              "qty": 0,
+              "name": "配件732"
+            }
+          ]
+        },
+        {
+          "code": "E-12",
+          "items": [
+            {
+              "sku": "SKU-W26Z",
+              "qty": 0,
+              "name": "配件525"
+            },
+            {
+              "sku": "SKU-WGJG",
+              "qty": 59,
+              "name": "配件608"
+            },
+            {
+              "sku": "SKU-MCVM",
+              "qty": 44,
+              "name": "配件768"
+            },
+            {
+              "sku": "SKU-386P",
+              "qty": 177,
+              "name": "配件366"
+            },
+            {
+              "sku": "SKU-E9W4",
+              "qty": 0,
+              "name": "配件601"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "WH-CD04",
+      "name": "成都四仓",
+      "shelves": [
+        {
+          "code": "A-08",
+          "items": [
+            {
+              "sku": "SKU-WUXE",
+              "qty": 129,
+              "name": "配件749"
+            },
+            {
+              "sku": "SKU-KJAQ",
+              "qty": 0,
+              "name": "配件685"
+            },
+            {
+              "sku": "SKU-WB9U",
+              "qty": 0,
+              "name": "配件899"
+            },
+            {
+              "sku": "SKU-YLFZ",
+              "qty": 134,
+              "name": "配件546"
+            },
+            {
+              "sku": "SKU-GW5V",
+              "qty": 237,
+              "name": "配件915"
+            }
+          ]
+        },
+        {
+          "code": "B-02",
+          "items": [
+            {
+              "sku": "SKU-68TV",
+              "qty": 204,
+              "name": "配件730"
+            },
+            {
+              "sku": "SKU-998K",
+              "qty": 159,
+              "name": "配件682"
+            },
+            {
+              "sku": "SKU-D4RJ",
+              "qty": 47,
+              "name": "配件645"
+            },
+            {
+              "sku": "SKU-2YQE",
+              "qty": 195,
+              "name": "配件799"
+            }
+          ]
+        },
+        {
+          "code": "C-06",
+          "items": [
+            {
+              "sku": "SKU-U988",
+              "qty": 97,
+              "name": "配件701"
+            },
+            {
+              "sku": "SKU-6CWZ",
+              "qty": 180,
+              "name": "配件321"
+            },
+            {
+              "sku": "SKU-ZGS8",
+              "qty": 0,
+              "name": "配件703"
+            },
+            {
+              "sku": "SKU-QKYA",
+              "qty": 195,
+              "name": "配件936"
+            },
+            {
+              "sku": "SKU-GW5V",
+              "qty": 235,
+              "name": "配件476"
+            }
+          ]
+        },
+        {
+          "code": "D-01",
+          "items": [
+            {
+              "sku": "SKU-K2JN",
+              "qty": 240,
+              "name": "配件939"
+            },
+            {
+              "sku": "SKU-AZWY",
+              "qty": 17,
+              "name": "配件676"
+            },
+            {
+              "sku": "SKU-Q4GK",
+              "qty": 82,
+              "name": "配件889"
+            },
+            {
+              "sku": "SKU-9LBT",
+              "qty": 161,
+              "name": "配件420"
+            },
+            {
+              "sku": "SKU-998K",
+              "qty": 85,
+              "name": "配件850"
+            }
+          ]
+        },
+        {
+          "code": "E-09",
+          "items": [
+            {
+              "sku": "SKU-MCVM",
+              "qty": 67,
+              "name": "配件441"
+            },
+            {
+              "sku": "SKU-2CFF",
+              "qty": 0,
+              "name": "配件395"
+            },
+            {
+              "sku": "SKU-2EGZ",
+              "qty": 65,
+              "name": "配件233"
+            },
+            {
+              "sku": "SKU-K7N8",
+              "qty": 122,
+              "name": "配件730"
+            },
+            {
+              "sku": "SKU-AHBR",
+              "qty": 189,
+              "name": "配件356"
+            }
+          ]
+        },
+        {
+          "code": "F-07",
+          "items": [
+            {
+              "sku": "SKU-3MPB",
+              "qty": 28,
+              "name": "配件639"
+            },
+            {
+              "sku": "SKU-4ETF",
+              "qty": 237,
+              "name": "配件606"
+            },
+            {
+              "sku": "SKU-K2JN",
+              "qty": 87,
+              "name": "配件160"
+            },
+            {
+              "sku": "SKU-W5FY",
+              "qty": 0,
+              "name": "配件123"
+            }
+          ]
+        },
+        {
+          "code": "G-07",
+          "items": [
+            {
+              "sku": "SKU-Q4GK",
+              "qty": 122,
+              "name": "配件806"
+            },
+            {
+              "sku": "SKU-WMSD",
+              "qty": 0,
+              "name": "配件957"
+            },
+            {
+              "sku": "SKU-D4RJ",
+              "qty": 78,
+              "name": "配件246"
+            },
+            {
+              "sku": "SKU-3MPB",
+              "qty": 0,
+              "name": "配件802"
+            },
+            {
+              "sku": "SKU-4SJY",
+              "qty": 0,
+              "name": "配件930"
+            },
+            {
+              "sku": "SKU-PYUW",
+              "qty": 25,
+              "name": "配件184"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
