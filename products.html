@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BeeWork E2E 商品清单</title>
+<style>
+body{font:16px -apple-system,system-ui,sans-serif;max-width:720px;margin:32px auto;padding:0 16px;color:#111}
+table{border-collapse:collapse;width:100%}th,td{border:1px solid #bbb;padding:6px 10px;text-align:left}th{background:#f2f2f2}
+td.n{text-align:right}
+</style>
+</head>
+<body>
+<h1>商品清单（测试用，全部为虚构数据）</h1>
+<p>运行编号：<b id="run">（网址里没有 run 参数）</b></p>
+<table id="products">
+<thead><tr><th>SKU</th><th>名称</th><th>价格（元）</th><th>库存（件）</th></tr></thead>
+<tbody>
+<tr><td>SKU-7Q3F</td><td>无线鼠标 M10</td><td class="n">89.90</td><td class="n">34</td></tr>
+<tr><td>SKU-K29B</td><td>机械键盘 K87</td><td class="n">329.00</td><td class="n">12</td></tr>
+<tr><td>SKU-D8XN</td><td>USB 集线器 4 口</td><td class="n">45.50</td><td class="n">0</td></tr>
+<tr><td>SKU-4WPA</td><td>桌面支架 S2</td><td class="n">99.99</td><td class="n">7</td></tr>
+<tr><td>SKU-M6TH</td><td>笔记本散热垫</td><td class="n">68.00</td><td class="n">52</td></tr>
+<tr><td>SKU-Z5R3</td><td>显示器挂灯</td><td class="n">158.00</td><td class="n">20</td></tr>
+<tr><td>SKU-9CJE</td><td>Type-C 数据线 1m</td><td class="n">19.90</td><td class="n">0</td></tr>
+<tr><td>SKU-H2VY</td><td>护腕垫</td><td class="n">100.00</td><td class="n">41</td></tr>
+<tr><td>SKU-R7KD</td><td>静音鼠标垫</td><td class="n">24.80</td><td class="n">160</td></tr>
+<tr><td>SKU-3BNU</td><td>蓝牙音箱 Mini</td><td class="n">129.50</td><td class="n">15</td></tr>
+<tr><td>SKU-X8EG</td><td>便携充电宝 10000</td><td class="n">100.01</td><td class="n">28</td></tr>
+<tr><td>SKU-6TQM</td><td>网线 5 米</td><td class="n">12.60</td><td class="n">300</td></tr>
+<tr><td>SKU-A4SW</td><td>摄像头遮挡贴</td><td class="n">6.50</td><td class="n">0</td></tr>
+<tr><td>SKU-F9LZ</td><td>手机支架 折叠款</td><td class="n">37.00</td><td class="n">9</td></tr>
+<tr><td>SKU-C3HP</td><td>游戏手柄 G3</td><td class="n">219.00</td><td class="n">4</td></tr>
+</tbody>
+</table>
+<script>
+// Query: run=<run id>. Only shows the run id; nothing is sent anywhere.
+var run = new URLSearchParams(location.search).get('run');
+if (run) document.getElementById('run').textContent = run;
+</script>
+</body>
+</html>
